@@ -9,4 +9,7 @@ authors:
     given-names: Alan
     orcid: "https://orcid.org/0009-0000-6986-1771"
     affiliation: "EnBra Group LLC"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25609144"
 repository-code: "https://github.com/alan-g-friar/contextual-completeness-retrieval-integrity"
