@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25609144.svg)](https://doi.org/10.5281/zenodo.25609144)
+
 # Contextual Completeness and Retrieval Integrity (CCRI)
 ## A Preliminary Case Study of Project-Source Retrieval, Memory and Decision Assurance in AI Assistants
 
